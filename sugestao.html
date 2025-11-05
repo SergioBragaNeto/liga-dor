@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liga d'Or</title>
+    <link rel="stylesheet" href="css/sug.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="menu-dropdown">
+  <div class="logo">
+    <a target="_blank" title="Liga D'Or">
+      <img src="img/logo/teste.png" alt="logo.png" title="Liga D'Or" width="90px" height="90px">
+    </a>
+  </div>  
+  <nav>
+    <ul>
+      <li><a href="index.html" title="Home">Home</a></li>
+      <li>
+        <a href="#">Grupo H</a>
+        <ul class="mega-dropdown">
+          <li class="row">
+            <ul class="menu-coluna">
+              <li><a href="real.html" title="Real Madrid">Real Madrid</a></li>
+              <li><a href="hilal.html" title="Al Hilal">Al Hilal</a></li>
+              <li><a href="pachuca.html" title="Pachuca">Pachuca</a></li>
+              <li><a href="salzburgo.html" title="Red Bull Salzburg">Red Bull Salzburg</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="#">Sobre</a>
+        <ul>
+          <li><a href="contato.html" title="Contato">Contato</a></li>
+          <li><a href="historia.html" title="Historia">História</a></li>
+          <li><a href="#" title="Sugestão">Sugestão</a></li>
+        </ul>
+      </li>
+      <li><a href="etica.html">Ética</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<div class="container">
+  <form name="meu_form">
+
+    <h1>Deixe sua Sugestão</h1>
+
+    <input type="text" id="nomeid" placeholder="Nome" required="required" name="nome"/>
+    <label for="nome">Nome</label>
+
+    <input type="tel" id="foneid" placeholder="(xx)xxxxx-xxxx" name="nome"/>
+    <label for="nome">Telefone</label>
+
+    <input type="email" id="emailid" placeholder="email" name="email"/>
+    <label for="nome">Email</label>
+
+    <textarea placeholder="Deixe sua Sugestão"></textarea>
+    
+    <input type="submit" class="enviar" onclick="Enviar();" value="Enviar"/>
+  </form>
+</div>
+</main>
+<footer >
+  <div class="rodape2"><p>&copy;Site Desenvolvido Pela Empresa Liga d'Or</p></div>
+
+  <div class="rodape3"><ul>
+    <li> <a href="historia.html">Historia</a> </li>
+    <li> <a href="contato.html">Entre em Contato</a></li>
+    <li> <a href="sugestao.html">Sugestão</a></li>
+    <li> <a href="etica.html">Ética</a></li>
+</ul>
+</div>
+
+<div class="rodape5">
+<ul>
+  <li> <a href="real.html">Real Madrid</a></li>
+  <li> <a href="hilal.html">Al Hilal</a> </li>
+  <li> <a href="pachuca.html">Pachuca</a> </li>
+  <li> <a href="salzburgo.html">Red Bull Salzburgo</a></li>
+</ul>
+</div>
+
+<div class="rodape4">
+<li><a href="#"><img src="img/contato/lin.png" alt="linkedin"></a> </li>
+<li><a href="#"><img src="img/contato/git.png" alt="github"></a></li>
+<li><a href="#"><img src="img/contato/insta.png" alt="instragram"></a></li>
+</div>
+
+</footer>
+<script src="js/script.js"></script>
+<div id="google_translate_element"></div>
+ 
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'pt', // Defina o idioma original da sua página (ex: 'pt' para Português)
+    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+  }, 'google_translate_element');
+}
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+ 
+<style>
+  /* Opcional: Estilize a aparência do seletor de idioma */
+  .goog-te-combo {
+    border: 1px solid #ccc;
+    padding: 5px;
+    border-radius: 4px;
+  }
+  #google_translate_element {
+    margin-top: 10px; /* Ajuste a margem superior conforme necessário */
+  }
+</style>
+  </body>
+</html>
